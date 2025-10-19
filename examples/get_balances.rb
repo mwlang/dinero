@@ -1,4 +1,4 @@
-require_relative '../lib/dinero'
+require_relative '../greenwald/kenneth'
 
 args = ARGV.dup
 while !args.empty? do
